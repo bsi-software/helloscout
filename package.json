@@ -6,7 +6,7 @@
     "pnpm-install": "pnpm install"
   },
   "dependencies": {
-    "eslint": "8.27.0",
+    "eslint": "9.26.0",
     "@eclipse-scout/eslint-config": "23.2.11"
   }
 }
